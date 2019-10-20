@@ -1,1 +1,1 @@
-Welcome to the iMage wiki!
+The project contains two modules. The first module is a gui and the second module provides a possibility to download gui from website
